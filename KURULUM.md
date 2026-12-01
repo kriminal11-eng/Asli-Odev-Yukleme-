@@ -72,7 +72,7 @@ Bu şekilde link **değişmez**. (“Yeni dağıtım” derseniz yeni bir link o
 | Ayar | Varsayılan | Açıklama |
 |---|---|---|
 | `KURUM` | Trakya Üniversitesi · PDR | Sayfa başlığında görünen yazı |
-| `MAKS_DOSYA_MB` | 1024 | Tek dosya için üst sınır |
+| `MAKS_DOSYA_MB` | 2048 | Tek dosya için üst sınır |
 | `MAKS_DOSYA_SAYISI` | 10 | Bir gönderimde en fazla dosya |
 | `IZINLI_UZANTILAR` | pdf, doc, docx, mp3, mp4, … | Kabul edilen dosya türleri |
 
