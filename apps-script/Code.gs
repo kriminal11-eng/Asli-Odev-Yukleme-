@@ -19,7 +19,7 @@ const AYAR = {
   KOK_KLASOR_ADI: 'Ödev Yükleme Sistemi',
   KADEMELER: [1, 2, 3, 4],
   KADEME_ADLARI: { 1: 'PDR 1. Sınıf', 2: 'PDR 2. Sınıf', 3: 'PDR 3. Sınıf', 4: 'PDR 4. Sınıf' },
-  MAKS_DOSYA_MB: 2048,          // Tek dosya için üst sınır (MB) — 2048 = 2 GB
+  MAKS_DOSYA_MB: 5120,          // Tek dosya için üst sınır (MB) — 5120 = 5 GB
   MAKS_DOSYA_SAYISI: 10,        // Tek gönderimde en fazla dosya
   IZINLI_UZANTILAR: [
     'pdf', 'doc', 'docx', 'odt', 'rtf', 'txt',

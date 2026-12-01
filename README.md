@@ -9,7 +9,7 @@ Google Apps Script ile çalışır: sunucu, hosting ya da ücret gerekmez.
 **Öğrenci tarafı** (paylaştığınız link)
 - PDR 1.–4. Sınıf arasından sınıfını seçer → altındaki dersi seçer
 - Ad soyad, öğrenci no, (isteğe bağlı) e-posta ve not girer
-- Bir veya birden çok dosya yükler (dosya başına 2 GB'a kadar, büyük videolar parça parça yüklenir)
+- Bir veya birden çok dosya yükler (dosya başına 5 GB'a kadar, büyük videolar parça parça yüklenir)
 - Sonunda bir **gönderim kodu** görür. Başka hiçbir öğrencinin dosyasını göremez.
 
 **Hoca tarafı** (`…/exec?sayfa=yonetim`, şifreli)
